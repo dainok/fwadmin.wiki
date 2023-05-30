@@ -5,7 +5,7 @@ FWAdmin implements External Dynamic Lists (EDL), which are dynamically populated
 ## Table of contents
 
 1. [Introduction](/dainok/fwadmin/wiki "Introduction")
-1. [Firewall configuration](/fwadmin/wiki/Firewall-configuration "Firewall configuration")
+1. [Firewall configuration](/dainok/fwadmin/wiki/Firewall-configuration "Firewall configuration")
 1. [NetBox with FWAdmin installation](/dainok/fwadmin/wiki/NetBox-with-FWAdmin-installation "NetBox with FWAdmin installation")
 1. [Utilizing FWAdmin](/dainok/fwadmin/wiki/Utilizing-FWAdmin "Utilizing FWAdmin")
 1. [Developing FWAdmin](/dainok/fwadmin/wiki/Developing-FWAdmin "Developing FWAdmin")
