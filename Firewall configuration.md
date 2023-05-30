@@ -25,7 +25,7 @@ Go to `Device` -> `Admin Roles` and add a new role:
 * XML/REST API: enable `Operational Requests` only.
 * Command Line: `None`.
 
-![panos-add-role]
+![Add role](/images/panos-add-role.png "Add role")
 
 ### Create a specific user used by FWAdmin
 
@@ -38,7 +38,7 @@ Go to `Device` -> `Administrators` and add a new administrator:
 * Administration Type: `Role Based`.
 * Profile: `session-fencing`.
 
-![panos-add-user]
+![Add user](/images/panos-add-user.png "Add user)
 
 Optionally, configure your password profile as desired.
 
@@ -73,7 +73,7 @@ Go to `Objects` -> `External Dynamic Lists` and add the required EDLs:
 * Source: type a temporary URL, you will update when FWAdmin is configured.
 * Check for update: `Five Minute`.
 
-![panos-edl]
+![Add EDL](/images/panos-edl.png "Add EDL)
 
 Optionally, set your certificate profile. If you intend to modify the check update interval, it is necessary to update the FWAdmin configuration accordingly.
 
