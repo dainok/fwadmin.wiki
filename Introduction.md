@@ -1,16 +1,14 @@
-# Introduction
-
 FWAdmin is a NetBox plugin designed to manage time-based remote access to equipment. It has been developed based on the requirements of several customers I have interacted with in recent years.
 
 FWAdmin implements External Dynamic Lists (EDL), which are dynamically populated based on a straightforward workflow involving datetime and user requests.
 
-## Table of Contents
+## Table of contents
 
-1. [Introduction](Home.md "Introduction")
-1. Firewall configuration
-1. NetBox with FWAdmin installation
-1. Utilizing FWAdmin
-1. Developing FWAdmin
+1. [Introduction](https://github.com/dainok/fwadmin/wiki "Introduction")
+1. [Firewall configuration]( "")
+1. [NetBox with FWAdmin installation]( "")
+1. [Utilizing FWAdmin]( "")
+1. [Developing FWAdmin]( "")
 
 ## Use Cases
 
@@ -22,11 +20,11 @@ The ICS gateway, provisioned by the supplier along with the plant, establishes a
 
 In the second use case (scenario B), the ICS equipment is accessed via a conventional Site-to-Site IPSec VPN:
 
-![scenario-a]
+![Scenario A](files/scenario-a.png "Scenario A")
 
 The IPSec VPN is established between the supplier and the organization, but there is no monitoring of who, when, and why someone is connecting to the plant equipment. To terminate the connection, we need to activate traffic only when maintenance is required.
 
-![scenario-b]
+![Scenario B](files/scenario-b.png "Scenario B")
 
 Both scenarios are similar, but the direction of traffic is different:
 
