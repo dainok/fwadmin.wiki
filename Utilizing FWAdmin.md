@@ -35,7 +35,7 @@ Go to `FWAdmin` -> `Firewalls` and add a new firewall:
 * Secret key: the password or the secret key to connect to the firewall.
 * Verify cert: uncheck to skip certificate validation.
 
-![fwadmin-firewall]
+![Add firewall](files/fwadmin-firewall.png "Add firewall")
 
 By adding the firewalls correctly, FWAdmin will be able to terminate active connections effectively when sessions expire.
 
@@ -48,7 +48,7 @@ Go to `FWAdmin` -> `Device groups` and add a new device group:
 * Name: the name of the group.
 * Devices: all associated NetBox devices.
 
-![fwadmin-devicegroup]
+![Add device group](/files/fwadmin-devicegroup.png "Add device group")
 
 ## Dynamic lists
 
@@ -62,7 +62,7 @@ Go to `FWAdmin` -> `Dynamic lists` and add a new dynamic list:
 * Firewalls: specify the firewalls where the dynamic lists will be configured. These firewalls are associated with the dynamic list. When the dynamic list is no longer used (all associated sessions have expired), a scheduled batch process will clear the sessions on those firewalls.
 * Rule: enter the name of the rule where the External Dynamic List (EDL) is configured. This rule determines the traffic sessions that will be cleared by the batch process. All traffic sessions allowed by this rule will be terminated.
 
-![fwadmin-dynamiclist]
+![Add dynamic list](/files/fwadmin-dynamiclist.png "Add dynamic list")
 
 By following these steps, you can create a dynamic list in FWAdmin that references specific device groups, is associated with designated firewalls, and has a defined rule for clearing traffic sessions.
 
@@ -106,7 +106,7 @@ Go to `Other` -> `Scripts` -> `SessionFence` and add a new recurrent script:
 * Recurs every: `5` (in minutes).
 * Commit changes: checked.
 
-![netbox-script]
+![Add script](files/netbox-script.png "Add script")
 
 With the above configuration, the session fencing batch script will run every five minutes, clearing expired sessions on the firewalls by making API calls. This ensures the timely termination of active connections as sessions expire.
 
@@ -121,10 +121,10 @@ Go to `FWAdmin` -> `Session requests` and add a new session request:
 * Start at: when the session should start.
 * End at: when the sessions should end.
 
-![fwadmin-sessionrequest.png]
+![Add session request](files/fwadmin-sessionrequest.png "Add session request")
 
 Once the session request has been added, it can be self-approved by the user itself or approved by who has the `can_approve_request_for_session` permission.
 
-![fwadmin-sessionrequest_selfapprove.png]
+![Self-Approve](files/fwadmin-sessionrequest_selfapprove.png "Self-Approve")
 
-![fwadmin-sessionrequest_approve.png]
+![Approve](files/fwadmin-sessionrequest_approve.png "Approve")

@@ -72,4 +72,4 @@ The following chapters explain the steps mentioned above.
 
 ## Request for Help
 
-If you require assistance, please open an issue on GitHub and consider sponsoring the project.
+If you require assistance, please [open an issue on GitHub](https://github.com/dainok/fwadmin/issues "FWAdmin issues") and consider [sponsoring the project](https://github.com/sponsors/dainok "Become a sponsor to Andrea Dainese").
