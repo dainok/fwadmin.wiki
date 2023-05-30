@@ -38,7 +38,7 @@ Go to `Device` -> `Administrators` and add a new administrator:
 * Administration Type: `Role Based`.
 * Profile: `session-fencing`.
 
-![Add user](files/panos-add-user.png "Add user)
+![Add user](files/panos-add-user.png "Add user")
 
 Optionally, configure your password profile as desired.
 
@@ -73,7 +73,7 @@ Go to `Objects` -> `External Dynamic Lists` and add the required EDLs:
 * Source: type a temporary URL, you will update when FWAdmin is configured.
 * Check for update: `Five Minute`.
 
-![Add EDL](files/panos-edl.png "Add EDL)
+![Add EDL](files/panos-edl.png "Add EDL")
 
 Optionally, set your certificate profile. If you intend to modify the check update interval, it is necessary to update the FWAdmin configuration accordingly.
 
