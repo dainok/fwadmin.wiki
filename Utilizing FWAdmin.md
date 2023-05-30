@@ -62,7 +62,7 @@ Go to `FWAdmin` -> `Dynamic lists` and add a new dynamic list:
 * Firewalls: specify the firewalls where the dynamic lists will be configured. These firewalls are associated with the dynamic list. When the dynamic list is no longer used (all associated sessions have expired), a scheduled batch process will clear the sessions on those firewalls.
 * Rule: enter the name of the rule where the External Dynamic List (EDL) is configured. This rule determines the traffic sessions that will be cleared by the batch process. All traffic sessions allowed by this rule will be terminated.
 
-![Add dynamic list](/files/fwadmin-dynamiclist.png "Add dynamic list")
+![Add dynamic list](files/fwadmin-dynamiclist.png "Add dynamic list")
 
 By following these steps, you can create a dynamic list in FWAdmin that references specific device groups, is associated with designated firewalls, and has a defined rule for clearing traffic sessions.
 
