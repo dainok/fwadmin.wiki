@@ -1,5 +1,3 @@
-# Developing FWAdmin
-
 You are invited to contribute to the improvement of FWAdmin. Before starting, please [open a issue](https://github.com/dainok/fwadmin/issues "FWAdmin issues") in the FWAdmin repository and discuss your idea.
 
 To begin, you need to fork the FWAdmin repository on GitHub.
