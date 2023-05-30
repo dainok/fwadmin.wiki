@@ -1,5 +1,3 @@
-# Firewall configuration
-
 The configuration of External Dynamic Lists (EDLs) on firewalls requires security engineers to possess the necessary knowledge. This section provides a concise overview of the essential steps to enable the functionality of EDLs with FWAdmin. For comprehensive instructions, it is recommended to refer to the vendor's documentation.
 
 ## Palo Alto Networks NGFW (PAN-OS)

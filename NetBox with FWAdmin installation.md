@@ -1,5 +1,3 @@
-# NetBox with FWAdmin installation
-
 The installation of NetBox is covered in the official [documentation](https://docs.netbox.dev/en/stable/installation/
  "NetBox Documentation"). The following paragraphs provide a summary of the installation process for NetBox with FWAdmin on Ubuntu Linux 22.04.
 

@@ -1,5 +1,3 @@
-# Utilizing FWAdmin
-
 The Firewall component in FWAdmin is responsible for storing the necessary credentials to terminate traffic sessions when their designated time expires.
 
 * Firewall: this component serves to store the necessary credentials for terminating traffic sessions upon the expiration of their designated time.
